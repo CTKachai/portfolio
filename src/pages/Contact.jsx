@@ -4,25 +4,29 @@ import toonCoffee from '../assets/toon3.png'; // 👈 เช็กชื่อ�
 function Contact() {
   const [status, setStatus] = useState('');
 
-  const handleSubmit = async (e) => {
+    const handleSubmit = async (e) => {
     e.preventDefault();
     setStatus('กำลังส่งข้อความ...');
 
-    const formData = new FormData(e.target);
-    formData.append('access_key', '550c5f6c-0d00-4ef6-83bf-1490a2bf1a6f'); // 👈 ใส่ Access Key เดิมของคุณตรงนี้
-    formData.append('subject', 'ข้อความใหม่จากเว็บ Portfolio');
+    try {
+      const formData = new FormData(e.target);
+      formData.append('access_key', 'YOUR_ACCESS_KEY_HERE'); // 👈 ใส่ Access Key ของคุณตรงนี้
+      formData.append('subject', 'ข้อความใหม่จากเว็บ Portfolio');
 
-    const response = await fetch('https://web3forms.com', {
-      method: 'POST',
-      body: formData
-    });
+      const response = await fetch('https://web3forms.com', {
+        method: 'POST',
+        body: formData
+      });
 
-    const data = await response.json();
-    if (data.success) {
-      setStatus('✓ ส่งข้อความเข้าอีเมลเรียบร้อยแล้วครับ!');
-      e.target.reset();
-    } else {
-      setStatus('✕ เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง');
+      const data = await response.json();
+      if (data.success) {
+        setStatus('✓ ส่งข้อความเข้าอีเมลเรียบร้อยแล้วค่ะ!');
+        e.target.reset();
+      } else {
+        setStatus('✕ ' + (data.message || 'ส่งไม่สำเร็จ กรุณาลองใหม่อีกครั้ง'));
+      }
+    } catch (err) {
+      setStatus('✕ เชื่อมต่อเซิร์ฟเวอร์ไม่ได้ กรุณาลองใหม่ค่ะ');
     }
   };
 
