@@ -13,7 +13,7 @@ function Contact() {
       formData.append('access_key', '550c5f6c-0d00-4ef6-83bf-1490a2bf1a6f'); // 👈 ใส่ Access Key ของคุณตรงนี้
       formData.append('subject', 'ข้อความใหม่จากเว็บ Portfolio');
 
-      const response = await fetch('https://web3forms.com', {
+      const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         body: formData
       });
