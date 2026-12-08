@@ -26,11 +26,11 @@ function Footer() {
         <div>
           <h4>Social</h4>
           <p className="footer-muted" style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', textDecoration: 'none' }}>GitHub</a>
+            <a href="https://github.com/CTKachai" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', textDecoration: 'none' }}>GitHub</a>
             <span>•</span>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', textDecoration: 'none' }}>LinkedIn</a>
+            <a href="https://www.linkedin.com/in/sasitorn-kachai-5a5ab136b?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', textDecoration: 'none' }}>LinkedIn</a>
             <span>•</span>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', textDecoration: 'none' }}>Instagram</a>
+            <a href="https://www.instagram.com/sasitorn_ct19/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', textDecoration: 'none' }}>Instagram</a>
           </p>
         </div>
       </div>
